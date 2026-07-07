@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multi-channel-river-bathymetry"
+version = "0.1.0"
+description = "Bathymetry interpolation for multichannel river networks from cross-sections and bank breaklines"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Adam Kiczko", email = "akiczko@gmail.com"},
+]
+keywords = ["bathymetry", "river", "hydraulics", "geospatial", "DEM", "cross-sections"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: GIS",
+]
+dependencies = [
+    "geopandas>=0.14",
+    "networkx>=3.0",
+    "numpy>=1.24",
+    "rasterio>=1.3",
+    "scipy>=1.10",
+    "shapely>=2.0",
+    "pandas>=2.0",
+]
+
+[project.optional-dependencies]
+dev = ["matplotlib>=3.7"]
+
+[project.urls]
+Homepage = "https://github.com/akiczko/multi_channel_river_bathymetry"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["multi_channel_river_bathymetry*"]
